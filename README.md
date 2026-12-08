@@ -2,6 +2,8 @@
 
 Windows tool to resize, move and visually rotate any open window.
 
+A quality-of-life project by **[Mondcrest Automations](https://mondcrest.com)**, an AI automation agency.
+
 - Window list with real app icons, search, live sizes
 - Custom width, height, X, Y; Portrait/Landscape toggle and Swap
 - Presets (1080p, 9:16, 4:5, square, phone, tablet) plus your own saved presets
@@ -31,4 +33,4 @@ pip install pyinstaller
 pyinstaller --onefile --noconsole --name WindowReshaper --icon app.ico --add-data "app.ico;." --collect-all customtkinter reshaper.py
 ```
 
-MIT licence. Mondcrest Automations.
+MIT licence. [Mondcrest Automations](https://mondcrest.com).
